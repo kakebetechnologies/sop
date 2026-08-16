@@ -27,9 +27,16 @@ a {
 a:hover,
 a:active,
 a:focus {
-    color: #719a0a;
+    color: #e74c3c;
     outline: none;
     text-decoration: none;
+}
+
+:root {
+    --primary-green: #27ae60;
+    --accent-red: #e74c3c;
+    --accent-yellow: #f1c40f;
+    --white: #ffffff;
 }
 
 .btn.custom-btn {
@@ -37,16 +44,25 @@ a:focus {
     font-family: 'Nunito', sans-serif;
     font-size: 16px;
     font-weight: 600;
-    color: #ffffff;
-    background: #fbaf32;
-    border: 2px solid #fbaf32;
+    color: var(--white);
+    background: var(--primary-green);
+    border: 2px solid var(--primary-green);
     border-radius: 5px;
     transition: .5s;
 }
 
 .btn.custom-btn:hover {
-    color: #fbaf32;
+    color: var(--primary-green);
     background: transparent;
+}
+
+.btn.custom-btn:last-child {
+    background: var(--accent-red);
+    border-color: var(--accent-red);
+}
+
+.btn.custom-btn:last-child:hover {
+    color: var(--accent-red);
 }
 
 .btn.custom-btn:focus,
@@ -62,7 +78,7 @@ a:focus {
 .back-to-top {
     position: fixed;
     display: none;
-    background: #fbaf32;
+    background: var(--primary-green);
     width: 44px;
     height: 44px;
     text-align: center;
@@ -81,7 +97,7 @@ a:focus {
 }
 
 .back-to-top:hover {
-    background: #719a0a;
+    background: var(--accent-red);
 }
 
 [class^="flaticon-"]:before, [class*=" flaticon-"]:before,
@@ -109,7 +125,7 @@ a:focus {
 
 .navbar .navbar-brand {
     margin: 0;
-    color: #fbaf32;
+    color: #27ae60;
     font-size: 45px;
     line-height: 0px;
     font-weight: 700;
@@ -118,8 +134,12 @@ a:focus {
     
 }
 
+.navbar .navbar-brand:hover {
+    color: #27ae60;
+}
+
 .navbar .navbar-brand span {
-    color: #719a0a;
+    color: #e74c3c;
 }
 
 .navbar .navbar-brand:hover {
@@ -157,11 +177,11 @@ a:focus {
     }
     
     .navbar .navbar-brand {
-        color: #fbaf32;
+        color: #27ae60;
     }
     
     .navbar.nav-sticky .navbar-brand {
-        color: #fbaf32;
+        color: #27ae60;
     }
 
     .navbar-light .navbar-nav .nav-link,
@@ -180,12 +200,12 @@ a:focus {
 
     .navbar-light .navbar-nav .nav-link:hover,
     .navbar-light .navbar-nav .nav-link.active {
-        color: #fbaf32;
+        color: #e74c3c;
     }
     
     .navbar-light.nav-sticky .navbar-nav .nav-link:hover,
     .navbar-light.nav-sticky .navbar-nav .nav-link.active {
-        color: #fbaf32;
+        color: #27ae60;
     }
 }
 
@@ -283,7 +303,7 @@ a:focus {
 }
 
 .carousel .carousel-text h1 span {
-    color: #fbaf32;
+    color: var(--accent-red);
 }
 
 .carousel .carousel-text p {
@@ -378,7 +398,7 @@ a:focus {
 
 .page-header h2 {
     position: relative;
-    color: #fbaf32;
+    color: var(--primary-green);
     font-size: 60px;
     font-weight: 700;
 }
@@ -403,7 +423,7 @@ a:focus {
     top: -1px;
     right: -7px;
     text-align: center;
-    color: #fbaf32;
+    color: var(--accent-yellow);
 }
 
 .page-header a:last-child::after {
@@ -430,7 +450,7 @@ a:focus {
 }
 
 .section-header p {
-    color: #719a0a;
+    color: var(--primary-green);
     margin-bottom: 5px;
     position: relative;
     font-size: 20px;
@@ -533,14 +553,14 @@ a:focus {
 
 .booking .booking-form .btn.custom-btn {
     width: 100%;
-    color: #fbaf32;
-    background: #ffffff;
-    border: 1px solid #ffffff;
+    color: var(--white);
+    background: var(--primary-green);
+    border: 1px solid var(--primary-green);
 }
 
 .booking .booking-form .btn.custom-btn:hover {
-    color: #ffffff;
-    background: transparent;
+    color: var(--white);
+    background: var(--accent-red);
 }
 
 
@@ -582,7 +602,7 @@ a:focus {
 }
 
 .food .food-item:hover i {
-    color: #719a0a;
+    color: var(--accent-red);
 }
 
 .food .food-item i::after {
@@ -592,7 +612,7 @@ a:focus {
     height: calc(100% + 20px);
     top: -20px;
     left: -15px;
-    border: 3px dotted #fbaf32;
+    border: 3px dotted var(--accent-yellow);
     border-right: transparent;
     border-bottom: transparent;
     border-radius: 100px;
@@ -600,7 +620,7 @@ a:focus {
 }
 
 .food .food-item:hover i::after {
-    border: 3px dotted #719a0a;
+    border: 3px dotted var(--accent-red);
     border-right: transparent;
     border-bottom: transparent;
 }
@@ -622,14 +642,14 @@ a:focus {
     height: 1px;
     bottom: 0;
     left: calc(50% - 25px);
-    background: #fbaf32;
+    background: var(--accent-yellow);
     transition: .3s;
 }
 
 .food .food-item a:hover::after {
     width: 100%;
     left: 0;
-    background: #719a0a;
+    background: var(--accent-red);
 }
 
 
@@ -836,11 +856,11 @@ a:focus {
 .feature .feature-item i {
     position: relative;
     display: block;
-    color: #719a0a;
+    color: var(--primary-green);
     font-size: 60px;
     line-height: 60px;
     margin-bottom: 15px;
-    background-image: linear-gradient(#719a0a, #fbaf32);
+    background-image: linear-gradient(var(--primary-green), var(--accent-red));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -852,7 +872,7 @@ a:focus {
     height: 40px;
     top: -10px;
     left: 20px;
-    background: #fbaf32;
+    background: var(--accent-yellow);
     border-radius: 30px;
     z-index: -1;
 }
@@ -881,16 +901,16 @@ a:focus {
 }
 
 .menu .menu-tab .nav.nav-pills .nav-link {
-    color: #ffffff;
-    background: #fbaf32;
+    color: var(--white);
+    background: var(--primary-green);
     border-radius: 5px;
     margin: 0 5px;
 }
 
 .menu .menu-tab .nav.nav-pills .nav-link:hover,
 .menu .menu-tab .nav.nav-pills .nav-link.active {
-    color: #ffffff;
-    background: #719a0a;
+    color: var(--white);
+    background: var(--accent-red);
 }
 
 .menu .menu-tab .tab-content {
@@ -952,8 +972,8 @@ a:focus {
     display: inline-block;
     float: right;
     padding-left: 5px;
-    color: #fbaf32;
-    background: #ffffff;
+    color: var(--accent-red);
+    background: var(--white);
 }
 
 .menu .menu-text p {
@@ -1184,11 +1204,11 @@ a:focus {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: #fbaf32;
+    background: var(--primary-green);
 }
 
 .testimonial .owl-dot.active {
-    background: #719a0a;
+    background: var(--accent-red);
 }
 
 
@@ -1248,7 +1268,7 @@ a:focus {
 }
 
 .blog .blog-meta i {
-    color: #fbaf32;
+    color: var(--primary-green);
     margin-right: 5px;
 }
 
@@ -1270,16 +1290,16 @@ a:focus {
 }
 
 .blog .pagination .page-link {
-    color: #fbaf32;
+    color: var(--primary-green);
     border-radius: 5px;
-    border-color: #fbaf32;
+    border-color: var(--primary-green);
     margin: 0 2px;
 }
 
 .blog .pagination .page-link:hover,
 .blog .pagination .page-item.active .page-link {
-    color: #ffffff;
-    background: #fbaf32;
+    color: var(--white);
+    background: var(--primary-green);
 }
 
 .blog .pagination .disabled .page-link {
@@ -1757,7 +1777,7 @@ a:focus {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #fbaf32;
+    background: var(--primary-green);
     border-radius: 50px;
 }
 
@@ -1777,7 +1797,17 @@ a:focus {
 .contact .contact-text h3 {
     font-size: 18px;
     font-weight: 700;
-    color: #719a0a;
+    color: var(--primary-green);
+}
+
+.contact .contact-social a {
+    margin-right: 10px;
+    font-size: 18px;
+    color: var(--primary-green);
+}
+
+.contact .contact-social a:hover {
+    color: var(--accent-red);
 }
 
 .contact .contact-text p {
@@ -1851,7 +1881,7 @@ a:focus {
     padding-bottom: 10px;
     font-size: 22px;
     font-weight: 700;
-    color: #fbaf32;
+    color: var(--primary-green);
 }
 
 .footer .footer-contact h2::after,
@@ -1863,7 +1893,7 @@ a:focus {
     height: 2px;
     bottom: 0;
     left: 0;
-    background: #719a0a;
+    background: var(--accent-red);
 }
 
 .footer .footer-link a {
@@ -1906,14 +1936,14 @@ a:focus {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #fbaf32;
+    background: var(--primary-green);
     border-radius: 35px;
     font-size: 16px;
-    color: #ffffff;
+    color: var(--white);
 }
 
 .footer .footer-social a:hover {
-    background: #719a0a;
+    background: var(--accent-red);
 }
 
 .footer .footer-social a:last-child {
